@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Hackathon Readiness Checker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Hackathon Readiness Checker</h1>
+    <p>Answer these questions to see if you're ready to submit.</p>
+
+    <form id="checkForm">
+      <label><input type="checkbox" /> Public GitHub repository created</label>
+      <label><input type="checkbox" /> README file added</label>
+      <label><input type="checkbox" /> Demo video recorded (≤ 2 minutes)</label>
+      <label><input type="checkbox" /> Devpost registration completed</label>
+      <label><input type="checkbox" /> Project submitted before deadline</label>
+
+      <button type="button" onclick="checkStatus()">Check Status</button>
+    </form>
+
+    <h2 id="result"></h2>
+    <p id="feedback"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
